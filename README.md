@@ -17,8 +17,8 @@
 
 | Repo | Description |
 |------|-------------|
-| **[3-tier-devsecops](https://github.com/YOUR_USERNAME/3-tier-devsecops)** | App code, Jenkins CI pipeline, Terraform, Ansible |
-| **[3-tier-devsecops-gitops](https://github.com/YOUR_USERNAME/3-tier-devsecops-gitops)** ← You are here | Kubernetes manifests (watched by Argo CD) |
+| **[3-tier-devsecops](https://github.com/harshitmanhas/3-tier-devsecops)** | App code, Jenkins CI pipeline, Terraform, Ansible |
+| **[3-tier-devsecops-gitops](https://github.com/harshitmanhas/3-tier-devsecops-gitops)** ← You are here | Kubernetes manifests (watched by Argo CD) |
 
 ---
 
@@ -87,7 +87,7 @@ AWS EKS Cluster — Zero downtime deployment ✅
 ### 1. Edit repo URL (one time)
 In `argocd/app-of-apps.yaml`, replace:
 ```yaml
-repoURL: https://github.com/YOUR_USERNAME/3-tier-devsecops-gitops
+repoURL: https://github.com/harshitmanhas/3-tier-devsecops-gitops
 ```
 
 ### 2. Apply
