@@ -109,15 +109,13 @@ kubectl get pods -n devops-project
 
 ## 🔧 Before First Deploy — Required Setup
 
-### Update your DockerHub username
-In both deployment files, replace `YOUR_DOCKERHUB_USERNAME`:
 
 ```bash
 # apps/frontend/deployment.yaml
-image: YOUR_DOCKERHUB_USERNAME/devops-project-frontend:latest
+image: harmanhas7/devops-project-frontend:latest
 
 # apps/backend/deployment.yaml
-image: YOUR_DOCKERHUB_USERNAME/devops-project-backend:latest
+image: harmanhas7/devops-project-backend:latest
 ```
 
 ### Update your domain
