@@ -39,7 +39,7 @@ spec:
           # IMAGE TAG IS UPDATED AUTOMATICALLY BY JENKINS CI PIPELINE (Stage 9)
           # Format: docker.io/YOUR_DOCKERHUB_USERNAME/devops-project-frontend:GIT_SHA-BUILD_NUM
           # Replace YOUR_DOCKERHUB_USERNAME with your actual DockerHub username
-          image: YOUR_DOCKERHUB_USERNAME/devops-project-frontend:latest
+          image: harmanhas7/devops-project-frontend:42b2abd1-12
           imagePullPolicy: Always
           ports:
             - name: http
